@@ -157,7 +157,8 @@
 
   :root {
     --jwFC2e: #af4d64 !important;
-    --xhUGwc: #521e2b !important; 
+    --xhUGwc: #521e2b !important;
+    --Lm570b: #250c11 !important;
   }
 
   .rfiSsc {
@@ -255,6 +256,119 @@
 
   .xrOgrb {
     border-top: 1px solid #c95a74;
+  }
+
+  .rXoM2c .niO4u {
+    background: #32131a !important;
+    border: 1px solid #c95a74 !important;
+  }
+
+  .niO4u {
+    border-radius: 6px !important;
+  }
+
+  .PnNbc {
+    background: #32131a !important;
+    border-right: 1px solid #c95a74 !important;
+  }
+
+  .lfsUlf {
+    background: #32131a !important;
+    border: 1px solid #c95a74 !important;
+  }
+
+  .u987h:hover {
+    text-decoration: none;
+    background-color: #56212d;
+  }
+
+  .J5OKee .Lvwayc, .aRDKUe .Lvwayc {
+    --gm3-sys-color-surface-container: #32131a !important;
+  }
+
+  .J5OKee .Agku8b, .aRDKUe .Agku8b {
+    background: #250c11 !important;
+  }
+
+  .bwIQH {
+    border-radius: 6px !important;
+    border: 1px solid #c95a74 !important;
+  }
+
+  .J5OKee .agfK1d.w5k6Yd:hover {
+    --gm3-sys-color-surface-container: #250c11 !important;
+  }
+
+  .J5OKee .Agku8b.w5k6Yd:hover {
+    --gm3-sys-color-surface-container: #250c11 !important;
+  }
+
+  .J5OKee .JP6mTe.w5k6Yd:hover {
+    --gm3-sys-color-surface-container: #250c11 !important;
+  }
+
+  .J5OKee .bMnvr, .aRDKUe .bMnvr {
+  	--gm3-sys-color-surface-container-highest: #250c11 !important;
+  }
+
+  .Lvwayc {
+    border-top-left-radius: 6px !important;
+    border-top-right-radius: 6px !important;
+    border-bottom-left-radius: 6px !important;
+    border: 1px solid #c95a74 !important;
+  }
+
+  .J5OKee .MIO7jc, .J5OKee .WxrWcf, .aRDKUe .MIO7jc, .aRDKUe .WxrWcf {
+    background: transparent !important;
+    color: #c95a74 !important;
+  }
+
+  .nz9sqb.EHzcec {
+    --gm3-sys-color-surface-container-high: #32131a !important;
+  }
+
+  .XU52Q .IYptce .MDy8u, .nz9sqb .o83JEf .nq7pOb.LVal7b {
+    --gm3-sys-color-surface-container-low: #250c11 !important;
+  }
+
+  .nz9sqb.EHzcec .XOaCHd {
+    --gm3-sys-color-surface-variant: #451a24 !important;
+  }
+
+  .EHzcec {
+    border-top-left-radius: 6px !important;
+    border-top-right-radius: 6px !important;
+    border-bottom-left-radius: 6px !important;
+    border-bottom-right-radius: 6px !important;
+    border: 1px solid #c95a74 !important;
+  }
+
+  .o83JEf .LVal7b:first-child {
+	  border-radius: 6px 6px 6px 6px !important;
+    border: 1px solid #c95a74 !important;
+  }
+
+  .EHzcec .LVal7b {
+	  padding: 16px 10px !important;
+  }
+
+  .iMlap {
+    background: #32131a !important;
+  }
+
+  .oIdq8b {
+    border-radius: 6px !important;
+	  border: 1px solid #c95a74 !important;
+  }
+
+  .p7eiqf {
+    border-radius: 6px !important;
+	  border: 1px solid #c95a74 !important;
+  }
+
+  .mXZJrb {
+	  border-radius: 6px !important;
+	  border: 1px solid #c95a74 !important;
   }
 
   /* ignore google font */
