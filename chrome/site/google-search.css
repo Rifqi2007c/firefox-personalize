@@ -248,6 +248,15 @@
     background-image: linear-gradient(transparent 0px,#250c11 52px,#250c11 80px) !important;
   }
 
+  .qEn1od {
+    background-color: #32131a !important;
+    border-right: 1px solid #c95a74;
+  }
+
+  .xrOgrb {
+    border-top: 1px solid #c95a74;
+  }
+
   /* ignore google font */
   html, body, h1, input, select { font-family: none !important }
   .n6owBd { font-family: none !important}
