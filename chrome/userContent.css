@@ -1,5 +1,8 @@
 @import url(site/youtube.css);
 @import url(site/google-search.css);
+@import url(site/pinterest.css);
+@import url(site/github.css);
+@import url(site/desmos.css);
 
 @-moz-document url(about:home), url(about:newtab), url(about:privatebrowsing) {
   .click-target-container *, .top-sites-list * {

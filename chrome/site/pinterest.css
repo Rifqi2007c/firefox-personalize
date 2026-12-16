@@ -1,0 +1,32 @@
+/* PINTEREST */
+
+@-moz-document domain("pinterest.com") {
+  :root {
+    --base-font-family-default-latin: none !important;
+    --sema-color-background-default: #1e1e2e !important;
+    --sema-color-text-default: #cdd6f4 !important;
+    --comp-iconbutton-color-icon-transparent-dark-gray-icon-enabled-deselected: #cdd6f4 !important;
+    --sema-color-background-selected: #89b4fa !important;
+    --sema-color-background-secondary: #313244 !important;
+    --sema-color-hover-background-secondary: #45475a !important;
+    --sema-color-border-decorative: #cba6f7 !important;
+    --comp-buttontoggle-color-background-save-enabled-deselected: #c96f88 !important;
+    --comp-buttontoggle-color-hover-background-save-enabled-deselected: #e593aa !important;
+    --sema-color-icon-default: #cdd6f4 !important;
+    --comp-iconbutton-color-hover-background-white-enabled-deselected: #313244 !important;
+    --sema-color-text-link: #89b4fa !important;
+    --sema-color-background-elevated-opaque-default: #1e1e2e !important;
+    --sema-color-border-interactive: #cba6f7 !important;
+    --comp-button-color-background-primary-default: #c96f88 !important;
+    --comp-button-color-hover-background-primary-default: #e593aa !important;
+    --base-color-pinterest: #f38ba8 !important;
+    --sema-color-hover-background-default: #45475a !important;
+    --sema-color-background-subtle: #45475a !important;
+    --comp-badge-color-background-neutral: #313244 !important;
+    --comp-avatar-color-background-default: #313244 !important;
+  }
+
+  body {
+    background: #1e1e2e;
+  }
+}

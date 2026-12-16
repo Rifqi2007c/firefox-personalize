@@ -1,0 +1,54 @@
+/* GITHUB */
+
+@-moz-document domain("github.com") {
+  :root {
+    --fontStack-sansSerif: none !important;
+  }
+
+  tt, code, samp {
+    font-family: none !important;
+    font-size: 12px;
+  }
+
+  .markdown-body h1 {
+    font-size: 1.5em !important;
+  }
+
+  :where(.prc-Link-Link-9ZwDx) {
+    color: #2890d6 !important;
+  }
+
+  [data-color-mode="light"][data-light-theme*="dark"], [data-color-mode="dark"][data-dark-theme*="dark"] {
+    --bgColor-default: #002530 !important;
+    --borderColor-default: #b58a00 !important;
+    --borderColor-muted: #b67726 !important;
+    --bgColor-inset: #00161c !important;
+    --button-default-bgColor-rest: #002029 !important;
+    --bgColor-muted: #002029 !important;
+    --button-inactive-bgColor: #123741 !important;
+    --bgColor-success-emphasis: #758800 !important;
+    --fgColor-muted: #3d7b8c !important;
+    --fgColor-default: #efe8d5 !important;
+    --menu-bgColor-active: #00181e;
+  }
+
+  .ContributionCalendar-day[data-level="4"] {
+    background-color: #93ab00 !important;
+  }
+
+  .ContributionCalendar-day[data-level="3"] {
+    background-color: #758800 !important;
+  }
+
+  .ContributionCalendar-day[data-level="2"] {
+    background-color: #546100;
+  }
+
+  .ContributionCalendar-day[data-level="1"] {
+    background-color: #2d3400 !important;
+  }
+
+  .ContributionCalendar-day, .ContributionCalendar-day[data-level="0"] {
+    background-color: #041a20 !important;
+  }
+}
